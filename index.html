@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background: #27ae60;
+            color: white;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #219150;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background: #2c3e50;
+            color: white;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                display: flex;
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>💰 Expense Tracker</h1>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- Home Section -->
+<section id="home">
+    <div class="container">
+        <h2>Add Expense</h2>
+
+        <div class="form-group">
+            <input type="text" placeholder="Expense Title">
+        </div>
+
+        <div class="form-group">
+            <input type="number" placeholder="Amount">
+        </div>
+
+        <div class="form-group">
+            <select>
+                <option>Food</option>
+                <option>Travel</option>
+                <option>Shopping</option>
+                <option>Other</option>
+            </select>
+        </div>
+
+        <button>Add Expense</button>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about">
+    <div class="container">
+        <h2>About</h2>
+        <p>
+            This is a simple expense tracker website created using HTML and CSS.
+            You can use this layout to build a fully functional app later using JavaScript.
+        </p>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+    <div class="container">
+        <h2>Contact</h2>
+
+        <div class="form-group">
+            <input type="text" placeholder="Your Name">
+        </div>
+
+        <div class="form-group">
+            <input type="email" placeholder="Your Email">
+        </div>
+
+        <div class="form-group">
+            <textarea placeholder="Your Message"></textarea>
+        </div>
+
+        <button>Send Message</button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Expense Tracker</p>
+</footer>
+
+</body>
+</html>
